@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Buddly Bilkent demo</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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//////////////////////////////////////7//////////////////////////////////////////////////////////////////////////////////0NeNrIAACTNSURBVHhe7V15fBPV9j9JZppksrVpaxfoXlpali6AZZGlUBAKKFREAQEFEXgWZLWIPGqrbLIUHiggKqDIvirQyuoCPJGlbLKXHVp2uiSTNM3M7zOTNHMnTdNJWsSnv+8fbW9mJs1859xzz/nec2/E8P/4UyCu6YT/R11ADBjUHfoYnhQ9egR/S8SMmc81OiwGwZAGR+nr78Ov1SHRmGHbWtH0l3ZqLsHfDpN9T3UEAAnzd5hOBYIpvlx6Lpt6XVMGIqgzKL8kAaS0ZJS/5u9m2CN9IpDWS3E3hVG8igJZuQE8dq6h6tB1NLhHAYARYIHUIJr+0p2rfyPD9kR5jt4uFWDFIDMaDQDlANIJYRTUHdHiW18aLX8ZjQCTacmoJlcC3DXsdH1UcXkZgNJDc1HqgkN8ShhSgjQidOBZA8XltIViC+ionwDqznU8t7jE7j8zht3cDcNeeoXyKGlW2TqmfuA1E54pRhBNkVbvrZL5R6tQ/PiaxVHQVmvjIF9wpKIOia7fNe2+rcG8qYzGi0EqhlH+V7Q6Fwx7suJuot1LVwu1z5TqjBikMfjXIt07Jo7ikoBqKbacM7BLLtQd0ekJjYKmXFid6QWPs/qrZul8Iso30sy7yyoYw37cSJhhjyj3NthsGcExjFwCzwpLLzXmGv4NDorWEBuFUGyBx+IDUCdEp+uj7mIy0pTyEHkx6Yq63V65MeHqg2bfA4iIChgwZLVWcg2cI12qCmV++wzc12r0BtEC5C1v33pmrnp4K6QRWCgxjTV2EkIxC/Wsk8Y6IHpI7F3EnTqA/4oJbzz47Y8nIMIp0SfF4dRBiOlh9gS4ZTlc1Hg0d/Jkb2/mV/aSJh7bQVOsCPhPN+7g6bnwbDBJh9xg5qUdTwDUIIBiFtJNJy9DbYme/Qjz0iJtrRijlXqg8l7S0zyn7D/4ZPB//6Cthj0fZ1+8Gsb87Po6MyJbMKeMMeemnY/+IpJhxQAqPWT923b0pu7Z+On0MPbpWxAkKxBb/bMweGzdALUkepJZ38L6p1Y6SInnjZkYVVykDYey6zJtxdS5b174ru+B4w8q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">
+<meta name="claude:search" content="A demo website for incoming exchange and international students at a Turkish university. Students follow an arrival line of stops, tick off residence permit and SIM card paperwork, look up campus offices, plan a sample timetable, browse campus restaurants and cafes, and search a self-service FAQ. It looks like a transit map in signal red, blue and yellow, like an onboarding portal or welcome app.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, a student service that feels like a shipped product
+   IDEA the first semester as a transit line: each piece of paperwork is a station you pass
+   PICTURE a big arrival line across the red hero, stations you tick off, with the detail of the selected stop beneath
+   COLOUR white ground, signal red field, transit blue second line, yellow "you are here"
+   TYPE Inter Tight 800 + Inter
+   LAYOUT laptop: title top-left, countdown right, line full width below; phone: title, line turns vertical, detail */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0e1013);--ink:light-dark(#121417,#f1f2f4);--mute:light-dark(#5b616b,#a3a9b3);
+--red:light-dark(#d8102b,#e8273f);--redd:light-dark(#a80a20,#9e0b1f);--blue:light-dark(#0a5bd3,#4b8dff);
+--yel:#ffd21f;--line:light-dark(#e3e5e8,#262a31);--soft:light-dark(#f4f5f7,#171a1f);--card:light-dark(#ffffff,#14171c);
+--ok:light-dark(#0b8a4a,#3fd08a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.05;letter-spacing:-.02em;margin:0}
+h2{font-size:clamp(30px,4vw,44px)}
+h3{font-size:21px;letter-spacing:-.01em}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.scroll{overflow-x:auto;scrollbar-width:none}
+button{font:inherit;color:inherit}
+.lede{color:var(--mute);max-width:62ch;margin-top:12px;font-size:17px}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:28px}
+
+/* top bar */
+header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));padding-top:env(safe-area-inset-top,0px)}
+header .wrap{display:flex;align-items:center;gap:20px;height:60px}
+.brand{display:flex;align-items:center;gap:10px;font:800 20px "Inter Tight",sans-serif;letter-spacing:-.02em;text-decoration:none;flex:none}
+.brand img{display:block;width:110px;height:auto}
+nav{display:flex;gap:4px;margin-left:auto}
+nav a{flex:none;text-decoration:none;padding:8px 12px;border-radius:999px;font-weight:500;font-size:15px;color:var(--mute)}
+nav a:hover,nav a:focus-visible{background:var(--soft);color:var(--ink);outline:none}
+
+/* hero */
+.hero{background:var(--red);color:#fff;padding-top:clamp(32px,5vw,64px);padding-bottom:0}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px;align-items:end}
+.hero h1{font-size:clamp(36px,5.4vw,60px);font-weight:800;max-width:15ch}
+.hero .lede{color:#ffe3e6}
+.count{background:#fff;color:#121417;border-radius:18px;padding:20px 22px;display:grid;grid-template-columns:auto 1fr;gap:4px 18px;align-items:center;justify-self:end;width:min(100%,380px)}
+.count b{font:800 clamp(44px,5vw,60px)/1 "Inter Tight",sans-serif;letter-spacing:-.03em;grid-row:span 2}
+.count span{font-weight:600}
+.count small{color:#5b616b;font-size:14px}
+.count .bar{grid-column:1/-1;height:8px;background:#eceef1;border-radius:9px;margin-top:12px;overflow:hidden}
+.count .bar i{display:block;height:100%;background:var(--blue);border-radius:9px;transition:width .4s}
+.count .pct{grid-column:1/-1;font-size:14px;color:#5b616b}
+
+.line{position:relative;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));margin-top:clamp(36px,5vw,56px);padding-bottom:24px}
+.line::before{content:"";position:absolute;left:6.25%;right:6.25%;top:22px;height:10px;background:#fff;border-radius:9px;opacity:.35}
+.line .fill{position:absolute;left:6.25%;top:22px;height:10px;background:#fff;border-radius:9px;transition:width .4s}
+.stop{position:relative;background:none;border:0;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:10px;padding:0 4px 8px;text-align:center;color:#fff}
+.stop .dot{width:54px;height:54px;border-radius:50%;background:var(--red);border:6px solid #fff;display:grid;place-items:center;font:800 18px "Inter Tight",sans-serif;transition:transform .15s}
+.stop.done .dot{background:#fff;color:var(--red)}
+.stop.sel .dot{background:var(--yel);border-color:var(--yel);color:#121417;transform:scale(1.12)}
+.stop .tx{display:flex;flex-direction:column;gap:2px}
+.stop .nm{font-weight:600;font-size:15px;line-height:1.25}
+.stop .wh{font-size:13px;color:#ffd5da}
+.stop:focus-visible{outline:3px solid var(--yel);outline-offset:4px;border-radius:12px}
+.detail{background:var(--bg);color:var(--ink);border-radius:22px 22px 0 0;padding:clamp(22px,3vw,34px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:24px 36px;align-items:start}
+.detail .k{color:var(--red);font-weight:700;font-size:15px}
+.detail h3{font-size:clamp(24px,2.6vw,30px);margin:4px 0 10px}
+.detail ul{margin:0;padding-left:20px}
+.detail li{margin:4px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;border:0;background:var(--ink);color:var(--bg);font-weight:600;cursor:pointer;text-decoration:none;white-space:nowrap}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.acts{display:flex;flex-direction:column;gap:10px}
+
+/* paperwork */
+.guides{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.guide{border:1px solid var(--line);border-radius:22px;overflow:hidden;background:var(--card);display:flex;flex-direction:column}
+.guide .gh{padding:24px 26px 20px;color:#fff}
+.guide .gh p{opacity:.9;margin-top:8px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border-bottom:1px solid var(--line)}
+.facts div{background:var(--card);padding:14px 18px}
+.facts b{display:block;font:800 22px/1.1 "Inter Tight",sans-serif;white-space:nowrap}
+.facts small{color:var(--mute);font-size:13px}
+.steps{list-style:none;margin:0;padding:22px 26px 6px;position:relative}
+.steps li{position:relative;padding:0 0 18px 36px}
+.steps li::before{content:"";position:absolute;left:7px;top:6px;width:12px;height:12px;border-radius:50%;border:3px solid var(--c);background:var(--card)}
+.steps li::after{content:"";position:absolute;left:12.5px;top:22px;bottom:2px;width:3px;background:var(--c);opacity:.35}
+.steps li:last-child::after{display:none}
+.steps b{display:block}
+.steps span{color:var(--mute);font-size:15px}
+.check{margin:0 26px 20px;background:var(--soft);border-radius:16px;padding:16px 18px}
+.check .ct{display:flex;justify-content:space-between;font-weight:700;margin-bottom:6px;gap:12px}
+.check .ct span{color:var(--mute);font-weight:500;white-space:nowrap}
+.check label{display:flex;gap:12px;align-items:flex-start;padding:7px 0;cursor:pointer;font-size:15px}
+.check input{width:20px;height:20px;margin:1px 0 0;accent-color:var(--ok);flex:none}
+.check input:checked+span{color:var(--mute);text-decoration:line-through}
+.warn{margin:0 26px 24px;border-left:4px solid var(--yel);padding:4px 0 4px 14px;font-size:15px}
+.warn b{display:block}
+.mini{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:32px}
+.mini div{border-top:3px solid var(--ink);padding-top:12px}
+.mini p{color:var(--mute);font-size:15px;margin-top:6px}
+
+/* chips */
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{min-height:40px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);cursor:pointer;font-weight:500;font-size:15px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+
+/* campus */
+.alt{background:var(--soft)}
+.places{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
+.place{background:var(--card);border-radius:18px;padding:20px;border:1px solid var(--line);display:flex;flex-direction:column;gap:6px}
+.place .tag{font-size:13px;font-weight:600;color:var(--blue)}
+.place p{color:var(--mute);font-size:15px}
+.place .meta{margin-top:auto;padding-top:8px;font-size:14px;display:flex;gap:6px 14px;flex-wrap:wrap}
+.place .meta span{overflow-wrap:anywhere}
+
+/* classes */
+.cls{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:36px;align-items:start}
+.code{display:flex;align-items:flex-end;gap:14px;font:800 clamp(64px,9vw,104px)/.9 "Inter Tight",sans-serif;letter-spacing:-.04em;flex-wrap:wrap}
+.code .n{color:var(--red)}
+.decode{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0 26px}
+.decode div{border-top:3px solid var(--c);padding-top:8px;font-size:15px}
+.decode b{display:block}
+.dates{list-style:none;margin:0;padding:0}
+.dates li{display:grid;grid-template-columns:8.2em minmax(0,1fr);gap:14px;padding:10px 0;border-top:1px solid var(--line)}
+.dates time{font-weight:700;white-space:nowrap}
+.dates span{color:var(--mute)}
+.picker{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.tt{display:grid;grid-template-columns:3.4em repeat(5,minmax(0,1fr));border:1px solid var(--line);border-radius:16px;overflow:hidden;font-size:13px;background:var(--card)}
+.tt div{border-top:1px solid var(--line);border-left:1px solid var(--line);min-height:34px;padding:4px 5px}
+.tt .h{font-weight:700;background:var(--soft);border-top:0;text-align:center;padding:8px 4px}
+.tt .t{color:var(--mute);border-left:0;font-variant-numeric:tabular-nums}
+.tt .c{background:var(--cc);color:#fff;font-weight:600;line-height:1.2;border-radius:6px;margin:2px;border:0}
+.tt .x{background:repeating-linear-gradient(45deg,var(--red),var(--red) 6px,var(--redd) 6px,var(--redd) 12px)}
+.ttnote{font-size:14px;color:var(--mute);margin-top:10px}
+.sys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:26px}
+.sys div{background:var(--soft);border-radius:14px;padding:14px}
+.sys b{display:block;font-family:"Inter Tight",sans-serif;font-size:18px}
+.sys span{font-size:14px;color:var(--mute)}
+
+/* food */
+.food{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:32px;align-items:start}
+.flist{display:grid;gap:10px;margin-top:18px}
+.fi{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:16px 18px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+.fi h3{font-size:18px}
+.fi p{grid-column:1;color:var(--mute);font-size:15px}
+.fi .pr{grid-column:2;grid-row:1/span 2;font:800 20px/1.1 "Inter Tight",sans-serif;color:var(--red);white-space:nowrap;align-self:center;text-align:right}.fi .pr small{display:block;font:500 13px Inter,sans-serif;color:var(--mute)}
+.fi .tg{grid-column:1/-1;display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
+.fi .tg span{font-size:13px;padding:2px 9px;border-radius:999px;background:var(--soft)}
+.empty{padding:24px;border:1.5px dashed var(--line);border-radius:16px;color:var(--mute);text-align:center}
+.menu{background:var(--yel);color:#121417;border-radius:22px;padding:24px;position:sticky;top:80px}
+.menu h3{margin-bottom:12px}
+.menu dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 14px;font-size:15px}
+.menu dt{font-weight:700}
+.menu dd{margin:0}
+.menu p{font-size:14px;margin-top:14px}
+
+/* ask */
+.ask{background:var(--blue);color:#fff}
+.askg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:36px;align-items:start}
+.ask .lede{color:#dce8ff}
+.sbox{display:flex;align-items:center;gap:10px;background:#fff;border-radius:16px;padding:6px 6px 6px 16px;margin-top:22px}
+.sbox input{flex:1;border:0;font:16px Inter,sans-serif;padding:10px 0;background:none;color:#121417;outline:none}
+.sbox svg{width:20px;height:20px;flex:none;color:#5b616b}
+.qs{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.qs button{background:rgba(255,255,255,.14);border:0;color:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font-size:14px;min-height:36px}
+.qs button:hover{background:rgba(255,255,255,.25)}
+.faq{display:grid;gap:10px}
+.faq details{background:var(--bg);color:var(--ink);border-radius:16px;padding:0 18px}
+.faq summary{cursor:pointer;font-weight:600;padding:16px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::after{content:"+";font-size:22px;line-height:1;color:var(--blue)}
+.faq details[open] summary::after{content:"–"}
+.faq details p{padding-bottom:16px;color:var(--mute);font-size:15px}
+.faq mark{background:var(--yel);color:#121417;border-radius:3px}
+.human{margin-top:18px;background:rgba(255,255,255,.12);border-radius:16px;padding:16px 18px;font-size:15px}
+.human b{display:block;font-size:16px}
+.sos{display:flex;gap:16px;align-items:center;margin-top:18px}
+.sos b{font:800 44px/1 "Inter Tight",sans-serif;color:var(--yel)}
+
+footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:24px}
+footer b{color:var(--ink);display:block;margin-bottom:4px}
+
+@media(max-width:980px){
+.places,.mini{grid-template-columns:repeat(2,minmax(0,1fr))}
+.detail{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.detail .acts{grid-column:1/-1;flex-direction:row;flex-wrap:wrap}
+.cls,.food,.askg{grid-template-columns:minmax(0,1fr)}
+.menu{position:static}
+footer .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+nav{display:none}
+header .mnav{display:flex}
+.hero .top{grid-template-columns:minmax(0,1fr)}
+.count{justify-self:stretch;width:100%}
+.line{grid-template-columns:minmax(0,1fr);gap:0;padding-bottom:20px}
+.line::before,.line .fill{left:24px;right:auto;top:28px;width:10px;height:calc(100% - 76px)}
+.line .fill{height:var(--fh,0)}
+.stop{flex-direction:row;text-align:left;gap:16px;padding:6px 0}
+.stop .dot{width:56px;height:56px;flex:none}
+.stop .tx{display:flex;flex-direction:column}
+.detail,.guides,.mini,.sys{grid-template-columns:minmax(0,1fr)}
+.places{grid-template-columns:minmax(0,1fr)}
+.facts b{font-size:19px}
+}
+@media(max-width:480px){footer .wrap{grid-template-columns:minmax(0,1fr)}.decode{grid-template-columns:minmax(0,1fr)}.tt{font-size:12px}}
+.mnav{display:none;gap:4px;padding:0 0 10px}
+.mnav a{flex:none;text-decoration:none;padding:7px 12px;border-radius:999px;background:var(--soft);font-size:14px;font-weight:500}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#home" aria-label="Buddly home">
+      <!-- Bud logo: https://www.datocms-assets.com/177322/1713966276-logo-bud.png -->
+      <img width="360" height="118" alt="Bud" src="data:image/png;base64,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//////////////////////////////////////7//////////////////////////////////////////////////////////////////////////////////0NeNrIAACTNSURBVHhe7V15fBPV9j9JZppksrVpaxfoXlpali6AZZGlUBAKKFREAQEFEXgWZLWIPGqrbLIUHiggKqDIvirQyuoCPJGlbLKXHVp2uiSTNM3M7zOTNHMnTdNJWsSnv+8fbW9mJs1859xzz/nec2/E8P/4UyCu6YT/R11ADBjUHfoYnhQ9egR/S8SMmc81OiwGwZAGR+nr78Ov1SHRmGHbWtH0l3ZqLsHfDpN9T3UEAAnzd5hOBYIpvlx6Lpt6XVMGIqgzKL8kAaS0ZJS/5u9m2CN9IpDWS3E3hVG8igJZuQE8dq6h6tB1NLhHAYARYIHUIJr+0p2rfyPD9kR5jt4uFWDFIDMaDQDlANIJYRTUHdHiW18aLX8ZjQCTacmoJlcC3DXsdH1UcXkZgNJDc1HqgkN8ShhSgjQidOBZA8XltIViC+ionwDqznU8t7jE7j8zht3cDcNeeoXyKGlW2TqmfuA1E54pRhBNkVbvrZL5R6tQ/PiaxVHQVmvjIF9wpKIOia7fNe2+rcG8qYzGi0EqhlH+V7Q6Fwx7suJuot1LVwu1z5TqjBikMfjXIt07Jo7ikoBqKbacM7BLLtQd0ekJjYKmXFid6QWPs/qrZul8Iso30sy7yyoYw37cSJhhjyj3NthsGcExjFwCzwpLLzXmGv4NDorWEBuFUGyBx+IDUCdEp+uj7mIy0pTyEHkx6Yq63V65MeHqg2bfA4iIChgwZLVWcg2cI12qCmV++wzc12r0BtEC5C1v33pmrnp4K6QRWCgxjTV2EkIxC/Wsk8Y6IHpI7F3EnTqA/4oJbzz47Y8nIMIp0SfF4dRBiOlh9gS4ZTlc1Hg0d/Jkb2/mV/aSJh7bQVOsCPhPN+7g6bnwbDBJh9xg5qUdTwDUIIBiFtJNJy9DbYme/Qjz0iJtrRijlXqg8l7S0zyn7D/4ZPB//6Cthj0fZ1+8Gsb87Po6MyJbMKeMMeemnY/+IpJhxQAqPWT923b0pu7Z+On0MPbpWxAkKxBb/bMweGzdALUkepJZ38L6p1Y6SInnjZkYVVykDYey6zJtxdS5b174ru+B4w8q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">
+      Buddly
+    </a>
+    <nav aria-label="Sections">
+      <a href="#paperwork">Paperwork</a><a href="#campus">Campus</a><a href="#classes">Classes</a><a href="#food">Food</a><a href="#ask">Ask</a>
+    </nav>
+  </div>
+  <div class="mnav scroll" aria-label="Sections">
+    <a href="#paperwork">Paperwork</a><a href="#campus">Campus</a><a href="#classes">Classes</a><a href="#food">Food</a><a href="#ask">Ask</a>
+  </div>
+</header>
+
+<main>
+<section class="band hero" id="home">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1>Your first semester at Bilkent, one stop at a time</h1>
+        <p class="lede">Paperwork, campus, classes and food for exchange and international students, in plain English. Tick each stop as you pass it.</p>
+      </div>
+      <div class="count" aria-live="polite">
+        <b id="days">–</b><span>days to orientation</span><small id="odate">Fall 2027 orientation</small>
+        <div class="bar"><i id="pbar" style="width:0"></i></div>
+        <div class="pct" id="ptxt">0 of 8 stops done</div>
+      </div>
+    </div>
+    <div class="line" id="line" role="list"></div>
+    <div class="detail" id="detail" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="band" id="paperwork">
+  <div class="wrap">
+    <div class="head">
+      <div><h2>Paperwork, without the queue</h2>
+      <p class="lede">The two things every new student asks the office about. Follow the line, tick your documents, and come to the desk only when everything is ready. Fees are 2026 figures.</p></div>
+    </div>
+    <div class="guides" id="guides"></div>
+    <div class="mini" id="mini"></div>
+  </div>
+</section>
+
+<section class="band alt" id="campus">
+  <div class="wrap">
+    <div class="head">
+      <div><h2>Find your way on campus</h2>
+      <p class="lede">Offices, study spaces, health and getting around. Filter by what you need today.</p></div>
+      <div class="chips" id="pchips"></div>
+    </div>
+    <div class="places" id="places"></div>
+  </div>
+</section>
+
+<section class="band" id="classes">
+  <div class="wrap cls">
+    <div>
+      <h2>Classes, decoded</h2>
+      <p class="lede">Bilkent teaches in English. Here is how to read a course code, and the dates that matter.</p>
+      <div class="code" style="margin-top:24px"><span>COMD</span><span class="n">358</span></div>
+      <div class="decode">
+        <div style="--c:var(--ink)"><b>COMD</b>Department: Communication and Design</div>
+        <div style="--c:var(--red)"><b>3</b>Year level: third-year course</div>
+        <div style="--c:var(--blue)"><b>58</b>Course number in the department</div>
+      </div>
+      <h3 style="margin-bottom:8px">Fall semester at a glance</h3><p style="color:var(--mute);font-size:14px;margin-bottom:6px">From the 2026–27 calendar. Fall 2027 follows the same pattern.</p>
+      <ul class="dates" id="dates"></ul>
+      <div class="sys" id="sys"></div>
+    </div>
+    <div>
+      <h3>Try your week</h3>
+      <p class="lede" style="margin-top:6px;font-size:15px">Pick courses to see your timetable. Clashes show striped.</p>
+      <div class="picker" id="picker"></div>
+      <div class="scroll"><div class="tt" id="tt"></div></div>
+      <p class="ttnote" id="ttnote"></p>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="food">
+  <div class="wrap food">
+    <div>
+      <h2>Where to eat between classes</h2>
+      <p class="lede">Cafeterias, cafés and late-night spots on Main, East and Middle campus.</p>
+      <div class="chips" id="fchips" style="margin-top:20px"></div>
+      <div class="flist" id="flist"></div>
+    </div>
+    <aside class="menu">
+      <h3>Pay with your ID card</h3><p style="margin:0 0 16px;font-size:15px">Load meal credits in STARS (SRS → Other Services → Purchase Meals) or at the cafeteria kiosks. One credit buys a set menu for 130 TL instead of 260 TL cash. Credits never expire.</p><h3>Read the menu</h3>
+      <dl>
+        <dt>Mercimek çorbası</dt><dd>Red lentil soup, the daily classic</dd>
+        <dt>Tavuk sote</dt><dd>Sautéed chicken with peppers</dd>
+        <dt>Kuru fasulye</dt><dd>White bean stew, often with pilav</dd>
+        <dt>Pilav</dt><dd>Rice (or bulgur pilavı: cracked wheat)</dd>
+        <dt>Etli / etsiz</dt><dd>With meat / without meat</dd>
+        <dt>Ayran</dt><dd>Salty yoghurt drink</dd>
+        <dt>Simit</dt><dd>Sesame bread ring, breakfast on the go</dd>
+        <dt>Tost</dt><dd>Toasted sandwich, usually with cheese</dd>
+        <dt>Vejetaryen</dt><dd>Vegetarian; ask “Et var mı?” (Is there meat?)</dd>
+      </dl>
+      <p>Tip: “Hesap, lütfen” means “The bill, please.”</p>
+    </aside>
+  </div>
+</section>
+
+<section class="band ask" id="ask">
+  <div class="wrap askg">
+    <div>
+      <h2>Ask before you queue</h2>
+      <p class="lede">Most questions at the exchange desk have the same answers. Search them here, any time of day.</p>
+      <label class="sbox" for="q">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+        <input id="q" type="search" placeholder="Try “insurance”, “SIM” or “transcript”" autocomplete="off">
+      </label>
+      <div class="qs" id="qs"></div>
+      <div class="human"><b>Still stuck?</b>Write to the Exchange Office at exchange@bilkent.edu.tr or call +90 312 290 1129. Walk-in hours: Tue–Wed 09:30–12:00 and 13:30–17:00, Thu–Fri 13:30–17:00.</div>
+      <div class="sos"><b>112</b><span>Emergency in Türkiye: ambulance, police and fire. Free from any phone.</span></div>
+    </div>
+    <div class="faq" id="faq"></div>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <div><b>Buddly</b>A COMD 358 student project demo for incoming exchange and international students. Not an official Bilkent University service. Fees, dates and hours change; confirm with the Exchange Office.</div>
+    <div><b>Pilot</b>Incoming exchange students, Fall 2027 semester</div>
+    <div><b>Sections</b><a href="#paperwork">Paperwork</a> · <a href="#campus">Campus</a> · <a href="#classes">Classes</a> · <a href="#food">Food</a></div>
+    <div><b>Sources</b>Checked December 2026 against Bilkent’s exchange, calendar and cafeteria pages, GİB and BTK. Tell us what was missing in your first week.</div>
+  </div>
+</footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k,d){try{return JSON.parse(localStorage.getItem('buddly.'+k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem('buddly.'+k,JSON.stringify(v))}catch(e){}}};
+
+/* ---------- DATA (checked Dec 2026 against Bilkent exchange pages, 2026 fees) ---------- */
+const STOPS=[
+ {n:'Before you fly',w:'2–3 months before',k:'Prepare',t:'Book your room and pack the right papers',
+  d:['Apply for your free double or triple dorm room on BILDORM (summer window)','Passport valid beyond your stay, plus a visa if your country needs one','Health insurance that covers your whole stay in Türkiye','Note your STARS ID and password from the acceptance email'],l:'#campus'},
+ {n:'Land in Ankara',w:'Official arrival days',k:'Arrive',t:'From Esenboğa Airport to campus',
+  d:['The Exchange Office picks students up on official arrival days at 12:00 and 16:00','Otherwise take Havaş or EGO bus 442 to the city, then a taxi','The airport is about 40 km from campus'],l:'#campus'},
+ {n:'Orientation',w:'Orientation week',k:'Welcome',t:'Orientation, course registration and survival Turkish',
+  d:['Course registration takes place in the Main Campus Library','A free survival Turkish course runs during orientation','Pick up the Student Personal Information Form from the Exchange Office'],l:'#classes'},
+ {n:'Get a SIM',w:'Orientation trip',k:'Phone',t:'A Turkish number for codes, banks and apps',
+  d:['Orientation includes a trip to Kentpark Mall to buy a SIM','Bring your passport: one line per operator until you have a permit number','Your foreign phone works for 120 days on a Turkish SIM'],l:'#sim'},
+ {n:'Insurance',w:'Before the permit',k:'Health',t:'Health insurance that the permit accepts',
+  d:['Private Turkish health insurance or SGK, covering the whole permit period','Keep a printed copy for your permit folder'],l:'#permit'},
+ {n:'Apply for permit',w:'Within 1 month',k:'Residence permit',t:'Fill e-ikamet at a supervised session',
+  d:['Sessions run during orientation in the BCC Labs, B-304 and B-305','Pay the 964 TL card fee online with your accrual number','Hand your folder in through the university'],l:'#permit'},
+ {n:'Add / drop',w:'First week of classes',k:'Classes',t:'Lock in your courses in STARS',
+  d:['In Fall 2026 the add/drop deadline was 22 September','Update your learning agreement and get it signed','Check your timetable for clashes'],l:'#classes'},
+ {n:'Permit card',w:'By post',k:'Done',t:'Your residence card arrives',
+  d:['The card is posted to your registered address','Carry it with your passport when you travel','Staying longer? Apply for an extension before it expires'],l:'#permit'}
+];
+const GUIDES=[
+ {id:'permit',c:'var(--red)',t:'Residence permit',s:'Needed if you stay longer than 90 days. Bilkent runs supervised application sessions during orientation, so most students finish it in their first week.',
+  f:[['1 month','to apply after arrival'],['964 TL','card fee in 2026'],['0 TL','permit fee for students']],
+  st:[['Get your university form','The Student Personal Information Form, from the Exchange Office.'],['Buy health insurance','Private Turkish policy or SGK, valid for the whole permit period.'],['Fill e-ikamet at a session','BCC Labs, Computer Center 3rd floor, rooms B-304 and B-305. Bring your passport.'],['Pay the card fee','At dijital.gib.gov.tr with the accrual number from your application. Keep the receipt.'],['Hand in your folder','Documents go to the Ankara Migration Office through the university.'],['Receive your card','Sent by post to your registered address.']],
+  ck:['Signed e-ikamet application form','Passport','Copies of passport ID, visa and entry-stamp pages','4 biometric photos','Student Personal Information Form','Health insurance policy','Dorm certificate or notarized rental contract','Card fee receipt'],
+  w:['Airbnb does not count as an address','Use a dorm certificate or a notarized or e-signed rental contract. Migration call centre: 157.']},
+ {id:'sim',c:'var(--blue)',t:'SIM card and phone',s:'Get a Turkish number in your first days. Your own phone works on it for 120 days; after that it is blocked unless you register it.',
+  f:[['Passport','is all you need'],['120 days','before an unregistered phone is blocked'],['54,258 TL','IMEI fee in 2026']],
+  st:[['Pick an operator','Turkcell, Vodafone or Türk Telekom. All sell prepaid packages for foreigners.'],['Buy at an official store','Join the Kentpark Mall trip in orientation. The line is registered to your passport.'],['Know the line limit','Since June 2026: one line per operator on a passport, three once you have a permit number.'],['Register only if you must','Pay at a tax office or GİB online, then register at the store or via e-Devlet “IMEI Kaydet”. Dial *#06# to see your IMEI.']],
+  ck:['Passport with Turkish entry stamp','Unlocked phone','Your Bilkent dorm address','Card or cash for the package'],
+  w:['A fall semester is 127 days','Arrival on 5 Sep to the last final on 10 Jan is just past the 120-day limit. Plan for the last week before you pay a 54,258 TL fee.']}
+];
+const MINI=[
+ ['e-Devlet','The government portal. With your residence permit number you can get a password at a PTT post office.'],
+ ['Tax number','Needed for a bank account. Free at a tax office or online with your passport.'],
+ ['AnkaraKart','City card for metro and buses. Metro M2 stops at Bilkent station.'],
+ ['Buddies and ESN','ESN Bilkent presents at orientation and runs trips and events. A buddy match is planned for the pilot.']
+];
+const PLACES=[
+ {c:'Offices',n:'International Students and Exchange Programs',b:'Registrar’s Office, Main campus',d:'Learning agreements, transcripts and permit help for exchange students. exchange@bilkent.edu.tr · +90 312 290 1129',h:'Tue–Wed 09:30–12:00, 13:30–17:00 · Thu–Fri 13:30–17:00'},
+ {c:'Offices',n:'Office of International Students',b:'Main campus',d:'A separate office for full-degree international students.',h:'Weekdays'},
+ {c:'Offices',n:'Turkish Teaching Unit',b:'G Building, GZ-14B',d:'Turkish as a Second Language I and II, for credit every semester.',h:'Weekdays'},
+ {c:'Study',n:'Main Campus Library',b:'A Block, Main campus',d:'Reading rooms, group study and course registration during orientation.',h:'Open until 03:00 in finals'},
+ {c:'Study',n:'East Campus Library',b:'East campus',d:'Quieter option close to the East campus dorms.',h:'Mon–Fri 08:30–23:00 · closed weekends'},
+ {c:'Study',n:'BCC Labs',b:'Computer Center, 3rd floor',d:'Where the residence permit sessions take place in orientation week.',h:'Rooms B-304 and B-305'},
+ {c:'Sports',n:'Dormitories Sports Hall',b:'Main campus dorms',d:'25 m six-lane pool. Book a slot first and bring your ID card.',h:'Closed Mondays'},
+ {c:'Sports',n:'Main Sports Hall',b:'Main campus',d:'Gym and football field. spor@bilkent.edu.tr',h:'Daily'},
+ {c:'Sports',n:'East Campus Sports Hall',b:'East campus',d:'Courts and a studio for classes.',h:'Daily'},
+ {c:'Getting around',n:'Campus rings',b:'Main campus and Main ↔ East',d:'Free buses around Main campus and between campuses.',h:'About every 20 min'},
+ {c:'Getting around',n:'Downtown shuttle',b:'To Sıhhiye and Tunus (Kızılay)',d:'Free with your Bilkent ID, including evenings and weekends.',h:'Hourly'},
+ {c:'Getting around',n:'Metro M2',b:'Bilkent station',d:'Kızılay–Koru line. City bus 111 links East campus to the station.',h:'Pay with AnkaraKart'},
+ {c:'Living',n:'Dorms',b:'Main and East campus',d:'Exchange students get a free double or triple room, first come first served.',h:'Apply on BILDORM'},
+ {c:'Living',n:'Bilka',b:'Dorm 76, Main campus',d:'Canteen and everyday shopping next to the dorms.',h:'07:00–23:00'},
+ {c:'Living',n:'Meteksan Store',b:'Main campus',d:'Stationery, books and daily needs.',h:'07:30–23:30'}
+];
+const PCATS=['All','Offices','Study','Sports','Getting around','Living'];
+const FOOD=[
+ {n:'Table d’hôte Cafeteria',a:'Main',t:'Cafeteria',d:'Set menu of four dishes. Breakfast 08:00–10:30, lunch 11:30–14:00, dinner 17:00–20:00, daily.',p:'130 TL',ps:'260 TL cash'},
+ {n:'Table d’hôte Cafeteria',a:'East',t:'Cafeteria',d:'Same set menu, close to the East campus dorms.',p:'130 TL',ps:'260 TL cash'},
+ {n:'Table d’hôte Cafeteria',a:'Middle',t:'Cafeteria',d:'Lunch only.',p:'130 TL',ps:'260 TL cash'},
+ {n:'Coffee Break',a:'Main',t:'Café',d:'Library ground and top floor, FEASS, SAL and V Building. Library branch open until 22:50 daily.',p:'',ps:''},
+ {n:'Coffee Break',a:'East',t:'Café',d:'In the SATM building.',p:'',ps:''},
+ {n:'Mozart Café',a:'Main',t:'Café',d:'B Building and EE Building. Also in East campus C, D and N buildings and the FMPA building.',p:'',ps:''},
+ {n:'Starbucks',a:'Main',t:'Café',d:'FADA and FBA buildings.',p:'',ps:''},
+ {n:'Fiero Café',a:'Main',t:'Café',d:'G Building and FEASS.',p:'',ps:''},
+ {n:'Express Café',a:'Main',t:'Café',d:'FADA and G Building, for a quick coffee between classes.',p:'',ps:''},
+ {n:'Sözeri Pide Hut',a:'Main',t:'Restaurant',d:'Pide, the Turkish oven-baked flatbread.',p:'',ps:''},
+ {n:'Sofa Café & Restaurant',a:'Main',t:'Restaurant',d:'Sit-down meals on Main campus.',p:'',ps:''},
+ {n:'Kıraç',a:'Main',t:'Late night',d:'The latest spot on campus, open until 02:00.',p:'',ps:''},
+ {n:'JOY-Z',a:'East',t:'Late night',d:'Dorm 90, 09:00–23:00. Also on Main campus.',p:'',ps:''},
+ {n:'Bilkent Center',a:'Off campus',t:'Restaurant',d:'Just outside the main gate: Burger King, Subway and a supermarket.',p:'',ps:''},
+ {n:'Ankuva',a:'Off campus',t:'Restaurant',d:'Pizza and Turkish food a short walk away.',p:'',ps:''}
+];
+const FCATS=['All','Main','East','Middle','Off campus','Cafeteria','Café','Late night'];
+const DATES=[
+ ['5–6 Sep','Arrival days and orientation'],['16 Sep','Classes begin'],['22 Sep','Add and drop deadline'],['29–30 Oct','Republic Day holiday'],['23 Oct–6 Nov','Withdraw period'],['25 Dec','Last day of classes'],['26 Dec–10 Jan','Final exams']
+];
+const SYS=[['STARS','Registration, grades and your timetable'],['SRS','Inside STARS: buy meals, open Moodle'],['Moodle','Course pages, one site per semester']];
+const COURSES=[
+ {c:'LNG 171',n:'Turkish as a Second Language I',k:'#d8102b',s:[[0,1,2],[2,1,1]]},
+ {c:'HIST 200',n:'History of Turkey',k:'#0a5bd3',s:[[1,3,2],[3,3,1]]},
+ {c:'ECON 101',n:'Introduction to economics',k:'#0b8a4a',s:[[0,2,2],[4,5,2]]},
+ {c:'COMD 358',n:'Communication and design',k:'#7a3cc2',s:[[2,5,3]]},
+ {c:'MAN 211',n:'Management',k:'#c25e00',s:[[1,6,2],[3,6,1]]}
+];
+const HOURS=['08:30','09:30','10:30','11:30','12:30','13:30','14:30','15:30','16:30'];
+const DAYS=['Mon','Tue','Wed','Thu','Fri'];
+const FAQ=[
+ ['How long do I have to apply for a residence permit?','Within one month of arrival. Bilkent runs supervised e-ikamet sessions in the BCC Labs during orientation week, so do it there with your passport.','permit ikamet deadline month'],
+ ['How much does the residence permit cost?','Student permits have no permit fee. You only pay the card fee: 964 TL in 2026, online at dijital.gib.gov.tr. The 2027 fee is announced in late December.','permit fee cost card price'],
+ ['Which health insurance is accepted?','Private Turkish health insurance or SGK general health insurance covering the whole permit period.','insurance health sgk'],
+ ['Is Airbnb accepted as my address?','No. Use a dorm certificate, or a notarized or e-signed rental contract.','address airbnb dorm rent permit'],
+ ['Can I use my own phone?','Yes, for 120 days on a Turkish SIM. After that it is blocked unless you register its IMEI. The fee was 54,258 TL in 2026.','sim phone imei'],
+ ['Where do I buy a SIM card?','At an official Turkcell, Vodafone or Türk Telekom store with your passport. Orientation includes a trip to Kentpark Mall for this.','sim operator store kentpark'],
+ ['How do I pay at the cafeteria?','Load meal credits onto your student ID card in STARS (SRS → Other Services → Purchase Meals) or at the cafeteria kiosks. A set menu is 1 credit (130 TL) instead of 260 TL cash. Credits never expire.','meal food cafeteria pay card credit'],
+ ['Can I change my courses?','Yes, in STARS until the add/drop deadline in the first week of classes. Update your learning agreement too.','courses add drop learning agreement'],
+ ['Is there a Turkish class?','A free survival Turkish course runs during orientation, and Turkish as a Second Language I and II are offered for credit each semester.','turkish language class'],
+ ['How do I get to the city centre?','The free downtown shuttle runs hourly to Sıhhiye and Tunus with your Bilkent ID. Metro M2 stops at Bilkent station.','transport bus metro city kizilay shuttle'],
+ ['Where do I live?','Exchange students get a free standard double or triple dorm room. Apply on BILDORM in the summer window.','dorm housing room bildorm live'],
+ ['How do I get my transcript sent home?','The Exchange Office sends it to your home university after final grades are in.','transcript grades home university'],
+ ['What do I do in an emergency?','Call 112 for ambulance, police or fire. For permit questions, the migration call centre is 157.','emergency 112 157 police']
+];
+
+/* ---------- ARRIVAL LINE ---------- */
+let done=store.get('stops',[0,1]);let sel=done.length<STOPS.length?Math.min(...[...Array(STOPS.length).keys()].filter(i=>!done.includes(i))):0;
+const line=$('#line');
+function drawLine(){
+  const narrow=matchMedia('(max-width:760px)').matches;
+  line.innerHTML='<i class="fill" id="fill"></i>'+STOPS.map((s,i)=>`<button class="stop${done.includes(i)?' done':''}${i===sel?' sel':''}" data-i="${i}" role="listitem" aria-pressed="${i===sel}"><span class="dot">${done.includes(i)?'✓':i+1}</span><span class="tx"><span class="nm">${esc(s.n)}</span><span class="wh">${esc(s.w)}</span></span></button>`).join('');
+  let last=-1;for(let i=0;i<STOPS.length;i++){if(done.includes(i))last=i;else break}
+  const f=$('#fill');
+  if(narrow){const btns=line.querySelectorAll('.stop');const h=last<0?0:btns[last].offsetTop+28-28;f.style.height=h+'px';f.style.width='10px'}
+  else{f.style.height='10px';f.style.width=last<=0?'0':(last/(STOPS.length-1)*87.5)+'%'}
+  const n=done.length;$('#pbar').style.width=(n/STOPS.length*100)+'%';$('#ptxt').textContent=`${n} of ${STOPS.length} stops done`;
+  const s=STOPS[sel];const isDone=done.includes(sel);
+  $('#detail').innerHTML=`<div><div class="k">Stop ${sel+1} · ${esc(s.k)}</div><h3>${esc(s.t)}</h3><p style="color:var(--mute)">${esc(s.w)}</p></div><ul>${s.d.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="acts"><button class="btn" id="mark">${isDone?'Mark as not done':'Mark as done'}</button><a class="btn ghost" href="${s.l}">Open the guide</a></div>`;
+  $('#mark').onclick=()=>{done=isDone?done.filter(x=>x!==sel):[...done,sel];store.set('stops',done);if(!isDone&&sel<STOPS.length-1)sel++;drawLine()};
+}
+line.addEventListener('click',e=>{const b=e.target.closest('.stop');if(!b)return;sel=+b.dataset.i;drawLine()});
+line.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowDown'){sel=Math.min(STOPS.length-1,sel+1)}else if(e.key==='ArrowLeft'||e.key==='ArrowUp'){sel=Math.max(0,sel-1)}else return;e.preventDefault();drawLine();line.querySelector('.sel').focus()});
+const lro=new ResizeObserver(()=>drawLine());lro.observe(line);
+
+/* ---------- COUNTDOWN ---------- */
+const od=new Date(2027,8,4);const now=new Date();const t0=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+const dd=Math.round((od-t0)/864e5);$('#days').textContent=dd>0?dd:'0';
+$('#odate').textContent='Fall 2027 orientation · '+od.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})+' (estimated)';
+
+/* ---------- GUIDES ---------- */
+let ticks=store.get('ticks',{permit:[1,3],sim:[0]});
+function drawGuides(){
+  $('#guides').innerHTML=GUIDES.map(g=>{const tk=ticks[g.id]||[];return `<article class="guide" id="${g.id}" style="--c:${g.c}">
+   <div class="gh" style="background:${g.c}"><h3 style="font-size:28px">${esc(g.t)}</h3><p>${esc(g.s)}</p></div>
+   <div class="facts">${g.f.map(f=>`<div><b>${esc(f[0])}</b><small>${esc(f[1])}</small></div>`).join('')}</div>
+   <ol class="steps">${g.st.map(s=>`<li><b>${esc(s[0])}</b><span>${esc(s[1])}</span></li>`).join('')}</ol>
+   <div class="check"><div class="ct">Your document checklist <span>${tk.length} of ${g.ck.length} ready</span></div>
+   ${g.ck.map((c,i)=>`<label for="ck-${g.id}-${i}"><input type="checkbox" id="ck-${g.id}-${i}" data-g="${g.id}" data-i="${i}" ${tk.includes(i)?'checked':''}><span>${esc(c)}</span></label>`).join('')}</div>
+   <div class="warn"><b>${esc(g.w[0])}</b>${esc(g.w[1])}</div></article>`}).join('');
+}
+$('#guides').addEventListener('change',e=>{const c=e.target;if(!c.dataset.g)return;const g=c.dataset.g,i=+c.dataset.i;let a=ticks[g]||[];a=c.checked?[...a,i]:a.filter(x=>x!==i);ticks[g]=a;store.set('ticks',ticks);const ct=c.closest('.check').querySelector('.ct span');ct.textContent=`${a.length} of ${GUIDES.find(x=>x.id===g).ck.length} ready`});
+drawGuides();
+$('#mini').innerHTML=MINI.map(m=>`<div><h3>${esc(m[0])}</h3><p>${esc(m[1])}</p></div>`).join('');
+
+/* ---------- CAMPUS ---------- */
+let pc='All';
+function drawPlaces(){
+  $('#pchips').innerHTML=PCATS.map(c=>`<button class="chip" aria-pressed="${c===pc}" data-c="${esc(c)}">${esc(c)}</button>`).join('');
+  $('#places').innerHTML=PLACES.filter(p=>pc==='All'||p.c===pc).map(p=>`<div class="place"><span class="tag">${esc(p.c)}</span><h3>${esc(p.n)}</h3><p>${esc(p.d)}</p><div class="meta"><span>${esc(p.b)}</span><span>${esc(p.h)}</span></div></div>`).join('');
+}
+$('#pchips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;pc=b.dataset.c;drawPlaces()});
+drawPlaces();
+
+/* ---------- CLASSES ---------- */
+$('#dates').innerHTML=DATES.map(d=>`<li><time>${esc(d[0])}</time><span>${esc(d[1])}</span></li>`).join('');
+$('#sys').innerHTML=SYS.map(s=>`<div><b>${esc(s[0])}</b><span>${esc(s[1])}</span></div>`).join('');
+let picked=store.get('courses',['LNG 171','HIST 200','ECON 101']);
+function drawTT(){
+  $('#picker').innerHTML=COURSES.map(c=>`<button class="chip" aria-pressed="${picked.includes(c.c)}" data-c="${c.c}" style="${picked.includes(c.c)?`background:${c.k};border-color:${c.k};color:#fff`:''}">${c.c}</button>`).join('');
+  const grid=HOURS.map(()=>DAYS.map(()=>[]));
+  COURSES.filter(c=>picked.includes(c.c)).forEach(c=>c.s.forEach(([d,h,len])=>{for(let k=0;k<len;k++)if(grid[h+k])grid[h+k][d].push(c)}));
+  let clash=0,hrs=0;
+  let html='<div class="h"></div>'+DAYS.map(d=>`<div class="h">${d}</div>`).join('');
+  HOURS.forEach((h,hi)=>{html+=`<div class="t">${h}</div>`;DAYS.forEach((d,di)=>{const cs=grid[hi][di];hrs+=cs.length?1:0;if(cs.length>1)clash++;
+   html+=cs.length?`<div class="c${cs.length>1?' x':''}" style="--cc:${cs[0].k}" title="${cs.map(c=>c.c+' '+c.n).join(' / ')}">${cs.map(c=>c.c).join(' + ')}</div>`:'<div></div>'})});
+  $('#tt').innerHTML=html;
+  $('#ttnote').textContent=`${picked.length} courses · ${hrs} class hours a week`+(clash?` · ${clash} clash${clash>1?'es':''}, pick another section in STARS`:' · no clashes')+'. Sample sections, for illustration.';
+}
+$('#picker').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const c=b.dataset.c;picked=picked.includes(c)?picked.filter(x=>x!==c):[...picked,c];store.set('courses',picked);drawTT()});
+drawTT();
+
+/* ---------- FOOD ---------- */
+let fc='All';
+function drawFood(){
+  $('#fchips').innerHTML=FCATS.map(c=>`<button class="chip" aria-pressed="${c===fc}" data-c="${esc(c)}">${esc(c)}</button>`).join('');
+  const L=FOOD.filter(f=>fc==='All'||f.a===fc||f.t===fc);
+  $('#flist').innerHTML=L.length?L.map(f=>`<div class="fi"><h3>${esc(f.n)}</h3>${f.p?`<span class="pr">${esc(f.p)}<small>${esc(f.ps)}</small></span>`:''}<p>${esc(f.d)}</p><div class="tg"><span>${esc(f.a)}${f.a==='Off campus'?'':' campus'}</span><span>${esc(f.t)}</span></div></div>`).join(''):'<div class="empty">Nothing here yet. Try another filter.</div>';
+}
+$('#fchips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;fc=b.dataset.c;drawFood()});
+drawFood();
+
+/* ---------- ASK ---------- */
+const QUICK=['permit fee','insurance','SIM','meal','dorm','shuttle'];
+$('#qs').innerHTML=QUICK.map(q=>`<button data-q="${q}">${q}</button>`).join('');
+function hl(t,q){const s=esc(t);if(!q)return s;const words=q.split(/\s+/).filter(w=>w.length>1).map(w=>w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'));return words.length?s.replace(new RegExp('('+words.join('|')+')','gi'),'<mark>$1</mark>'):s}
+function drawFaq(){
+  const q=$('#q').value.trim().toLowerCase();const ws=q.split(/\s+/).filter(Boolean);
+  const L=FAQ.map(f=>({f,sc:ws.reduce((a,w)=>a+((f[0]+' '+f[1]+' '+f[2]).toLowerCase().includes(w)?1:0),0)})).filter(x=>!ws.length||x.sc>0).sort((a,b)=>b.sc-a.sc);
+  $('#faq').innerHTML=L.length?L.map((x,i)=>`<details ${ws.length&&i===0?'open':''}><summary>${hl(x.f[0],q)}</summary><p>${hl(x.f[1],q)}</p></details>`).join(''):'<div class="empty" style="color:#dce8ff;border-color:rgba(255,255,255,.4)">No answer yet. Ask the Exchange Programs Office, and we will add it here.</div>';
+}
+$('#q').addEventListener('input',drawFaq);
+$('#qs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$('#q').value=b.dataset.q;drawFaq()});
+drawFaq();
+}
+</script>
+</body>
+</html>
